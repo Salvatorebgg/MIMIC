@@ -1,0 +1,18 @@
+Package: MIMICWorkbench
+Type: Shiny
+Title: MIMIC ICU Research Workbench
+Version: 0.1.0
+Authors@R: person("Clinical Toolkit", role = c("aut", "cre"), email = "example@example.com")
+Description: A Shiny research workbench for MIMIC-IV ICU studies, covering data package preparation, local upload, cohort cleaning, automated analysis, publication-grade figures, tables, interpretation, and manuscript templates.
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
+Imports:
+    shiny,
+    htmltools,
+    ggplot2,
+    scales
+Suggests:
+    readxl,
+    survival,
+    survminer,
+    ragg

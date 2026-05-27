@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Rscript -e \"parse\\(file='D:/BaiduSyncdisk/document/workdocument/task/网站搭建/临床/工具/database/MIMIC/app.R'\\)\")"
+    ]
+  }
+}
